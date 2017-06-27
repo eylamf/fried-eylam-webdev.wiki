@@ -12,6 +12,11 @@ EDIT USER AND LOGOUT
 - once you update you account, your profile screen should show the additional information
 - to logout, click the power button icon on the top right of the nav header on the profile page
 
+HOME SCREEN / DASHBOARD
+- this page shows you suggested businesses in random cities unless you specify your favorite city in your profile/edit account screen (see above note to instructions)
+- if you click the 'refresh' glyphicon on the top right of the navbar, you will refresh the suggestion list and a new category of businesses and a location will be chosen
+- the businesses of users you follow should show up underneath this
+
 SEARCH
 - In order to search, use the navigation bar at the bottom of the screen and press the search icon.
 - On the search page, enter a category (optional) or press one of the given options
@@ -36,9 +41,12 @@ FOLLOWING
 - to follow another user:
 1) you can go to the 'search' page (middle icon on the nav bar on the bottom) and then click the blue button on the top right of the screen
 2) if you view additional info about a business and a user has commented, you can add that user by clicking the '+' button by their username
+- people you follow will show up in your profile page. Their businesses will show up on the home screen/dashboard
 
 ADMIN
 - I create an admin user already but if it does not show, simply use 'admin/admin' as username and password
 - click the icon at them most right of the navbar on the bottom of the screen
 - a list of users should appear
 - to create another user: click the blue button on the TOP navbar that says 'create user +'
+
+THANKS! :)
