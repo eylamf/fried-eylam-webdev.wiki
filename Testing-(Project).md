@@ -4,6 +4,14 @@ The login and registration is very similar to that of the HW assignments.
 
 A user can either be a member or not. Members have the ability to 'like' and 'comment/view comments' of posts/businesses. They can also 'follow' other users and see what businesses that user has liked or commented on.
 
+EDIT USER AND LOGOUT
+- when you register you simply input a username and password (x2)
+- to provide more info/edit your account, click the 'cog' icon on the top right next to the power button
+- here you can input and email, first name, last name, and favorite city
+- favorite city is used for giving you suggested businesses on you 'home screen' (the most left icon of the bottom navbar)
+- once you update you account, your profile screen should show the additional information
+- to logout, click the power button icon on the top right of the nav header on the profile page
+
 SEARCH
 - In order to search, use the navigation bar at the bottom of the screen and press the search icon.
 - On the search page, enter a category (optional) or press one of the given options
